@@ -34,3 +34,8 @@ jobs:
           test -f docs/robots.txt
           grep -q 'noindex,nofollow' docs/index.html
           grep -q 'Review preview' docs/index.html
+
+          test -f AUDIT_QUEUE.md
+          test -f data/program-details.json
+          grep -q 'AI-assisted' docs/index.html
+          grep -q 'Report a correction' docs/index.html

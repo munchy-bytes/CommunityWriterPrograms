@@ -1,0 +1,122 @@
+{
+  "src-amezmo-1": {
+    "payment": "cash_mentioned",
+    "amount": "$300 per 2,000-word article",
+    "application": "invited",
+    "eligibility": "PHP hosting, deployment or web development expertise; original content.",
+    "instructions": "Use the contact form on the contributor page.",
+    "ai_policy": null
+  },
+  "src-bugfender-1": {
+    "payment": "historical",
+    "amount": "Previously advertised up to $500",
+    "application": "paused",
+    "eligibility": "Mobile or frontend development expertise.",
+    "instructions": "Register only for future consideration; do not email articles.",
+    "ai_policy": null
+  },
+  "src-signoz-1": {
+    "payment": "cash_mentioned",
+    "amount": null,
+    "application": "invited",
+    "eligibility": "Professional backend development or observability experience; technical writing samples.",
+    "instructions": "Choose or propose a topic and submit samples via the official application form.",
+    "ai_policy": null
+  },
+  "src-draft-dev-1": {
+    "payment": "cash_mentioned",
+    "amount": null,
+    "application": "invited",
+    "eligibility": "Software developers; applicants across experience levels encouraged.",
+    "instructions": "Apply using the form embedded in the official writer page.",
+    "ai_policy": null
+  },
+  "src-corellium-1": {
+    "payment": "cash_mentioned",
+    "amount": null,
+    "application": "invited",
+    "eligibility": "Experienced cybersecurity professionals, particularly mobile app security.",
+    "instructions": "Submit a topic, outline and writing sample using the provider form.",
+    "ai_policy": "AI-generated content is excluded."
+  },
+  "src-civo-1": {
+    "payment": "mixed",
+    "amount": null,
+    "application": "invited",
+    "eligibility": "Practical cloud-native, AI or infrastructure expertise.",
+    "instructions": "Pitch an idea before drafting; confirm PayPal or credit compensation.",
+    "ai_policy": "Original work required; AI-generated material excluded per reviewed guidelines."
+  },
+  "src-mssqltips-1": {
+    "payment": "cash_mentioned",
+    "amount": null,
+    "application": "invited",
+    "eligibility": "SQL Server, data and related technical expertise.",
+    "instructions": "Use the official contribution form and confirm editorial requirements.",
+    "ai_policy": "AI-generated articles prohibited per reviewed guidelines."
+  },
+  "src-simple-talk-1": {
+    "payment": "cash_mentioned",
+    "amount": null,
+    "application": "invited",
+    "eligibility": "Technical expertise; prior writing experience preferred but not required.",
+    "instructions": "Contact the editor as directed on the official page with subjects and samples.",
+    "ai_policy": "Contributor-created content required; AI-generated content not accepted."
+  },
+  "src-smashing-magazine-1": {
+    "payment": "cash_mentioned",
+    "amount": null,
+    "application": "invited",
+    "eligibility": "Individual web designers and developers; first-time writers welcome.",
+    "instructions": "Pitch an original idea and outline using the official submission instructions.",
+    "ai_policy": null
+  },
+  "src-hygraph-1": {
+    "payment": "mixed",
+    "amount": null,
+    "application": "unknown",
+    "eligibility": null,
+    "instructions": "Confirm current recruitment and whether cash compensation is available.",
+    "ai_policy": null
+  },
+  "src-in-plain-english-1": {
+    "payment": "conditional",
+    "amount": null,
+    "application": "unknown",
+    "eligibility": "Separate paid assignments may be available to selected community members.",
+    "instructions": "Confirm access to a paid assignment; normal publication submissions are unpaid.",
+    "ai_policy": null
+  },
+  "src-iod-content-agency-1": {
+    "payment": "cash_mentioned",
+    "amount": null,
+    "application": "invited",
+    "eligibility": "Technical cloud, data or security expertise; country eligibility unconfirmed.",
+    "instructions": "Review the talent network requirements and application form.",
+    "ai_policy": null
+  },
+  "src-software-testing-help-1": {
+    "payment": "cash_mentioned",
+    "amount": null,
+    "application": "invited",
+    "eligibility": "Software testing or technical tutorial expertise.",
+    "instructions": "Review the author page and confirm availability before submitting.",
+    "ai_policy": null
+  },
+  "src-vultr-1": {
+    "payment": "unknown",
+    "amount": null,
+    "application": "invited",
+    "eligibility": null,
+    "instructions": "Inspect the creator program registration and confirm payment terms.",
+    "ai_policy": null
+  },
+  "src-software-engineering-daily-1": {
+    "payment": "unknown",
+    "amount": null,
+    "application": "invited",
+    "eligibility": null,
+    "instructions": "Follow the page's writing-sample and email application instructions.",
+    "ai_policy": null
+  }
+}

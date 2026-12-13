@@ -134,10 +134,10 @@
   {
     "source_id": "src-bugfender-1",
     "observed_on": "2026-12-14",
-    "observation": "payment_mentioned",
+    "observation": "paused",
     "topic": "Mobile & frontend development",
-    "summary": "The developer writer call mentions payment, original technical articles and a registration form. Confirm terms and eligibility before applying.",
-    "locator": "Why write for us?; Getting started",
+    "summary": "The writer call advertises up to $500 for accepted work, but explicitly says positions are filled. The form is for future consideration, not current recruitment.",
+    "locator": "Why write for us?; Getting started (positions filled)",
     "resolved_url": null,
     "review_state": "preliminary",
     "permission_review": "pending"

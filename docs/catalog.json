@@ -20,7 +20,8 @@
         "review_state": "preliminary",
         "permission_review": "pending"
       },
-      "publication": "candidate"
+      "publication": "candidate",
+      "details": null
     },
     {
       "source_id": "src-amezmo-1",
@@ -38,7 +39,15 @@
         "review_state": "preliminary",
         "permission_review": "pending"
       },
-      "publication": "candidate"
+      "publication": "candidate",
+      "details": {
+        "payment": "cash_mentioned",
+        "amount": "$300 per 2,000-word article",
+        "application": "invited",
+        "eligibility": "PHP hosting, deployment or web development expertise; original content.",
+        "instructions": "Use the contact form on the contributor page.",
+        "ai_policy": null
+      }
     },
     {
       "source_id": "src-appsignal-1",
@@ -56,7 +65,8 @@
         "review_state": "preliminary",
         "permission_review": "pending"
       },
-      "publication": "candidate"
+      "publication": "candidate",
+      "details": null
     },
     {
       "source_id": "src-bugfender-1",
@@ -66,15 +76,23 @@
       "review": {
         "source_id": "src-bugfender-1",
         "observed_on": "2026-12-14",
-        "observation": "payment_mentioned",
+        "observation": "paused",
         "topic": "Mobile & frontend development",
-        "summary": "The developer writer call mentions payment, original technical articles and a registration form. Confirm terms and eligibility before applying.",
-        "locator": "Why write for us?; Getting started",
+        "summary": "The writer call advertises up to $500 for accepted work, but explicitly says positions are filled. The form is for future consideration, not current recruitment.",
+        "locator": "Why write for us?; Getting started (positions filled)",
         "resolved_url": null,
         "review_state": "preliminary",
         "permission_review": "pending"
       },
-      "publication": "candidate"
+      "publication": "candidate",
+      "details": {
+        "payment": "historical",
+        "amount": "Previously advertised up to $500",
+        "application": "paused",
+        "eligibility": "Mobile or frontend development expertise.",
+        "instructions": "Register only for future consideration; do not email articles.",
+        "ai_policy": null
+      }
     },
     {
       "source_id": "src-civo-1",
@@ -92,7 +110,15 @@
         "review_state": "preliminary",
         "permission_review": "pending"
       },
-      "publication": "candidate"
+      "publication": "candidate",
+      "details": {
+        "payment": "mixed",
+        "amount": null,
+        "application": "invited",
+        "eligibility": "Practical cloud-native, AI or infrastructure expertise.",
+        "instructions": "Pitch an idea before drafting; confirm PayPal or credit compensation.",
+        "ai_policy": "Original work required; AI-generated material excluded per reviewed guidelines."
+      }
     },
     {
       "source_id": "src-code-tuts-1",
@@ -100,7 +126,8 @@
       "source_url": "https://code.tutsplus.com/call-for-authors-write-for-tuts--cms-22034a",
       "kind": "program_page",
       "review": null,
-      "publication": "candidate"
+      "publication": "candidate",
+      "details": null
     },
     {
       "source_id": "src-codiga-1",
@@ -108,7 +135,8 @@
       "source_url": "https://www.codiga.io/write-for-us/",
       "kind": "program_page",
       "review": null,
-      "publication": "candidate"
+      "publication": "candidate",
+      "details": null
     },
     {
       "source_id": "src-codingsight-1",
@@ -116,7 +144,8 @@
       "source_url": "https://codingsight.com",
       "kind": "program_page",
       "review": null,
-      "publication": "candidate"
+      "publication": "candidate",
+      "details": null
     },
     {
       "source_id": "src-corellium-1",
@@ -134,7 +163,15 @@
         "review_state": "preliminary",
         "permission_review": "pending"
       },
-      "publication": "candidate"
+      "publication": "candidate",
+      "details": {
+        "payment": "cash_mentioned",
+        "amount": null,
+        "application": "invited",
+        "eligibility": "Experienced cybersecurity professionals, particularly mobile app security.",
+        "instructions": "Submit a topic, outline and writing sample using the provider form.",
+        "ai_policy": "AI-generated content is excluded."
+      }
     },
     {
       "source_id": "src-draft-dev-1",
@@ -152,7 +189,15 @@
         "review_state": "preliminary",
         "permission_review": "pending"
       },
-      "publication": "candidate"
+      "publication": "candidate",
+      "details": {
+        "payment": "cash_mentioned",
+        "amount": null,
+        "application": "invited",
+        "eligibility": "Software developers; applicants across experience levels encouraged.",
+        "instructions": "Apply using the form embedded in the official writer page.",
+        "ai_policy": null
+      }
     },
     {
       "source_id": "src-egghead-1",
@@ -160,7 +205,8 @@
       "source_url": "https://egghead.io/write-for-egghead",
       "kind": "program_page",
       "review": null,
-      "publication": "candidate"
+      "publication": "candidate",
+      "details": null
     },
     {
       "source_id": "src-every-developer-content-agency-1",
@@ -178,7 +224,8 @@
         "review_state": "preliminary",
         "permission_review": "pending"
       },
-      "publication": "candidate"
+      "publication": "candidate",
+      "details": null
     },
     {
       "source_id": "src-hygraph-1",
@@ -196,7 +243,15 @@
         "review_state": "preliminary",
         "permission_review": "pending"
       },
-      "publication": "candidate"
+      "publication": "candidate",
+      "details": {
+        "payment": "mixed",
+        "amount": null,
+        "application": "unknown",
+        "eligibility": null,
+        "instructions": "Confirm current recruitment and whether cash compensation is available.",
+        "ai_policy": null
+      }
     },
     {
       "source_id": "src-in-plain-english-1",
@@ -214,7 +269,15 @@
         "review_state": "preliminary",
         "permission_review": "pending"
       },
-      "publication": "candidate"
+      "publication": "candidate",
+      "details": {
+        "payment": "conditional",
+        "amount": null,
+        "application": "unknown",
+        "eligibility": "Separate paid assignments may be available to selected community members.",
+        "instructions": "Confirm access to a paid assignment; normal publication submissions are unpaid.",
+        "ai_policy": null
+      }
     },
     {
       "source_id": "src-iod-content-agency-1",
@@ -232,7 +295,15 @@
         "review_state": "preliminary",
         "permission_review": "pending"
       },
-      "publication": "candidate"
+      "publication": "candidate",
+      "details": {
+        "payment": "cash_mentioned",
+        "amount": null,
+        "application": "invited",
+        "eligibility": "Technical cloud, data or security expertise; country eligibility unconfirmed.",
+        "instructions": "Review the talent network requirements and application form.",
+        "ai_policy": null
+      }
     },
     {
       "source_id": "src-kestra-1",
@@ -250,7 +321,8 @@
         "review_state": "preliminary",
         "permission_review": "pending"
       },
-      "publication": "candidate"
+      "publication": "candidate",
+      "details": null
     },
     {
       "source_id": "src-loginradius-1",
@@ -268,7 +340,8 @@
         "review_state": "preliminary",
         "permission_review": "pending"
       },
-      "publication": "candidate"
+      "publication": "candidate",
+      "details": null
     },
     {
       "source_id": "src-magic-1",
@@ -276,7 +349,8 @@
       "source_url": "https://form.typeform.com/to/Wgzsocor",
       "kind": "application_form",
       "review": null,
-      "publication": "candidate"
+      "publication": "candidate",
+      "details": null
     },
     {
       "source_id": "src-magicpod-1",
@@ -284,7 +358,8 @@
       "source_url": "https://frost-act-be2.notion.site/MagicPod-Writers-Program-ea85c41d617943559a351f85c3add632",
       "kind": "application_form",
       "review": null,
-      "publication": "candidate"
+      "publication": "candidate",
+      "details": null
     },
     {
       "source_id": "src-make-use-of-1",
@@ -292,7 +367,8 @@
       "source_url": "https://www.makeuseof.com/contributor/",
       "kind": "program_page",
       "review": null,
-      "publication": "candidate"
+      "publication": "candidate",
+      "details": null
     },
     {
       "source_id": "src-mcp-agent-1",
@@ -300,7 +376,8 @@
       "source_url": "https://forms.gle/MALE8ju94QWmYWVdA",
       "kind": "application_form",
       "review": null,
-      "publication": "candidate"
+      "publication": "candidate",
+      "details": null
     },
     {
       "source_id": "src-mem0-1",
@@ -308,7 +385,8 @@
       "source_url": "https://mem0ai.notion.site/2edf22c70c9080f7b366d6481e2a8869?pvs=105",
       "kind": "application_form",
       "review": null,
-      "publication": "candidate"
+      "publication": "candidate",
+      "details": null
     },
     {
       "source_id": "src-mssqltips-1",
@@ -326,7 +404,15 @@
         "review_state": "preliminary",
         "permission_review": "pending"
       },
-      "publication": "candidate"
+      "publication": "candidate",
+      "details": {
+        "payment": "cash_mentioned",
+        "amount": null,
+        "application": "invited",
+        "eligibility": "SQL Server, data and related technical expertise.",
+        "instructions": "Use the official contribution form and confirm editorial requirements.",
+        "ai_policy": "AI-generated articles prohibited per reviewed guidelines."
+      }
     },
     {
       "source_id": "src-nanonet-1",
@@ -334,7 +420,8 @@
       "source_url": "https://nanonets.com/blog/write-for-us/",
       "kind": "program_page",
       "review": null,
-      "publication": "candidate"
+      "publication": "candidate",
+      "details": null
     },
     {
       "source_id": "src-neverinstall-1",
@@ -342,7 +429,8 @@
       "source_url": "https://blog.neverinstall.com/neverinstall-technical-writer-program/",
       "kind": "program_page",
       "review": null,
-      "publication": "candidate"
+      "publication": "candidate",
+      "details": null
     },
     {
       "source_id": "src-php-architect-1",
@@ -350,7 +438,8 @@
       "source_url": "https://www.phparch.com/editorial/write-for-us/",
       "kind": "program_page",
       "review": null,
-      "publication": "candidate"
+      "publication": "candidate",
+      "details": null
     },
     {
       "source_id": "src-quicknode-1",
@@ -358,7 +447,8 @@
       "source_url": "https://quicknode.notion.site/quicknode/QuickNode-Authorship-Program-d808a87ee50b48c9a16ed19b13e09115",
       "kind": "application_form",
       "review": null,
-      "publication": "candidate"
+      "publication": "candidate",
+      "details": null
     },
     {
       "source_id": "src-saturncloud-1",
@@ -376,7 +466,8 @@
         "review_state": "preliminary",
         "permission_review": "pending"
       },
-      "publication": "candidate"
+      "publication": "candidate",
+      "details": null
     },
     {
       "source_id": "src-signoz-1",
@@ -394,7 +485,15 @@
         "review_state": "preliminary",
         "permission_review": "pending"
       },
-      "publication": "candidate"
+      "publication": "candidate",
+      "details": {
+        "payment": "cash_mentioned",
+        "amount": null,
+        "application": "invited",
+        "eligibility": "Professional backend development or observability experience; technical writing samples.",
+        "instructions": "Choose or propose a topic and submit samples via the official application form.",
+        "ai_policy": null
+      }
     },
     {
       "source_id": "src-simple-talk-1",
@@ -412,7 +511,15 @@
         "review_state": "preliminary",
         "permission_review": "pending"
       },
-      "publication": "candidate"
+      "publication": "candidate",
+      "details": {
+        "payment": "cash_mentioned",
+        "amount": null,
+        "application": "invited",
+        "eligibility": "Technical expertise; prior writing experience preferred but not required.",
+        "instructions": "Contact the editor as directed on the official page with subjects and samples.",
+        "ai_policy": "Contributor-created content required; AI-generated content not accepted."
+      }
     },
     {
       "source_id": "src-sitepoint-1",
@@ -420,7 +527,8 @@
       "source_url": "https://form.typeform.com/to/DMmYfn",
       "kind": "application_form",
       "review": null,
-      "publication": "candidate"
+      "publication": "candidate",
+      "details": null
     },
     {
       "source_id": "src-smashing-magazine-1",
@@ -438,7 +546,15 @@
         "review_state": "preliminary",
         "permission_review": "pending"
       },
-      "publication": "candidate"
+      "publication": "candidate",
+      "details": {
+        "payment": "cash_mentioned",
+        "amount": null,
+        "application": "invited",
+        "eligibility": "Individual web designers and developers; first-time writers welcome.",
+        "instructions": "Pitch an original idea and outline using the official submission instructions.",
+        "ai_policy": null
+      }
     },
     {
       "source_id": "src-software-engineering-daily-1",
@@ -456,7 +572,15 @@
         "review_state": "preliminary",
         "permission_review": "pending"
       },
-      "publication": "candidate"
+      "publication": "candidate",
+      "details": {
+        "payment": "unknown",
+        "amount": null,
+        "application": "invited",
+        "eligibility": null,
+        "instructions": "Follow the page's writing-sample and email application instructions.",
+        "ai_policy": null
+      }
     },
     {
       "source_id": "src-software-testing-help-1",
@@ -474,7 +598,15 @@
         "review_state": "preliminary",
         "permission_review": "pending"
       },
-      "publication": "candidate"
+      "publication": "candidate",
+      "details": {
+        "payment": "cash_mentioned",
+        "amount": null,
+        "application": "invited",
+        "eligibility": "Software testing or technical tutorial expertise.",
+        "instructions": "Review the author page and confirm availability before submitting.",
+        "ai_policy": null
+      }
     },
     {
       "source_id": "src-solace-1",
@@ -492,7 +624,8 @@
         "review_state": "preliminary",
         "permission_review": "pending"
       },
-      "publication": "candidate"
+      "publication": "candidate",
+      "details": null
     },
     {
       "source_id": "src-sqlshack-1",
@@ -500,7 +633,8 @@
       "source_url": "https://www.sqlshack.com/about-us/",
       "kind": "program_page",
       "review": null,
-      "publication": "candidate"
+      "publication": "candidate",
+      "details": null
     },
     {
       "source_id": "src-stack-overflow-1",
@@ -508,7 +642,8 @@
       "source_url": "https://stackoverflow.blog/2020/01/27/blog-contributor-guidelines/?cb=1",
       "kind": "program_page",
       "review": null,
-      "publication": "candidate"
+      "publication": "candidate",
+      "details": null
     },
     {
       "source_id": "src-testmu-ai-1",
@@ -516,7 +651,8 @@
       "source_url": "https://www.testmuai.com/lambdatest-write-for-us/",
       "kind": "program_page",
       "review": null,
-      "publication": "candidate"
+      "publication": "candidate",
+      "details": null
     },
     {
       "source_id": "src-testsigma-1",
@@ -524,7 +660,8 @@
       "source_url": "https://testsigma.com/testsigma-writers-program",
       "kind": "program_page",
       "review": null,
-      "publication": "candidate"
+      "publication": "candidate",
+      "details": null
     },
     {
       "source_id": "src-tutorialspoint-1",
@@ -532,7 +669,8 @@
       "source_url": "https://www.tutorialspoint.com/about/tutorials_writing.htm",
       "kind": "program_page",
       "review": null,
-      "publication": "candidate"
+      "publication": "candidate",
+      "details": null
     },
     {
       "source_id": "src-twilio-1",
@@ -550,7 +688,8 @@
         "review_state": "preliminary",
         "permission_review": "pending"
       },
-      "publication": "candidate"
+      "publication": "candidate",
+      "details": null
     },
     {
       "source_id": "src-vultr-1",
@@ -568,7 +707,15 @@
         "review_state": "preliminary",
         "permission_review": "pending"
       },
-      "publication": "candidate"
+      "publication": "candidate",
+      "details": {
+        "payment": "unknown",
+        "amount": null,
+        "application": "invited",
+        "eligibility": null,
+        "instructions": "Inspect the creator program registration and confirm payment terms.",
+        "ai_policy": null
+      }
     },
     {
       "source_id": "src-webwash-1",
@@ -586,7 +733,8 @@
         "review_state": "preliminary",
         "permission_review": "pending"
       },
-      "publication": "candidate"
+      "publication": "candidate",
+      "details": null
     }
   ]
 }

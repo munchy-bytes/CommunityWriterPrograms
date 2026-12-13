@@ -50,6 +50,18 @@ def build(core):
         if n["resolved_url"] is not None and not safe_url(n["resolved_url"]):
             raise ValueError("Unsafe redirect")
         notes[n["source_id"]] = n
+    details = load(ROOT / "data/program-details.json")
+    for ident, d in details.items():
+        if ident not in notes or set(d) != {"payment","amount","application","eligibility","instructions","ai_policy"}:
+            raise ValueError("Invalid details or unreviewed source: " + ident)
+        if d["payment"] not in {"cash_mentioned","mixed","conditional","historical","unknown"} or d["application"] not in {"invited","paused","unknown"}:
+            raise ValueError("Invalid payment/application classification")
+        if notes[ident]["observation"] in {"paused","redirected"} and d["application"] == "invited":
+            raise ValueError("Unavailable program cannot invite applications")
+        if d["amount"] is not None and d["payment"] not in {"cash_mentioned","historical"}:
+            raise ValueError("Unsupported amount classification")
+        if any(d[k] is not None and (not isinstance(d[k],str) or not d[k].strip()) for k in ("amount","eligibility","instructions","ai_policy")):
+            raise ValueError("Invalid detail text")
     entries = []
     for ident in sorted(lead_ids):
         s = by_source[ident]
@@ -57,7 +69,7 @@ def build(core):
             raise ValueError("Unsafe source URL")
         entries.append(dict(source_id=ident,provider=by_name[s["organization_id"]],
                             source_url=s["url"],kind=s["kind"],review=notes.get(ident),
-                            publication="candidate"))
+                            publication="candidate",details=details.get(ident)))
     return dict(schema_version=1,core_revision=pin,mode="review_preview",published_count=0,entries=entries)
 
 
