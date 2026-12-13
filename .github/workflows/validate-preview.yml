@@ -1,0 +1,36 @@
+name: Validate writer preview
+on:
+  pull_request:
+  push:
+    branches: [master]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          repository: munchy-bytes/opportunity-core
+          ref: a6ba46728b84e514d7c876830e1ccd6ce4cfcfb9
+          path: opportunity-core
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install -r opportunity-core/requirements.txt
+      - run: python tools/build_preview.py --core opportunity-core --check
+      - run: node --check docs/app.js
+      - name: Check preview files and references
+        run: |
+          test -f docs/index.html
+          test -f docs/style.css
+          test -f docs/favicon.svg
+          test -f docs/robots.txt
+          grep -q 'noindex,nofollow' docs/index.html
+          grep -q 'Review preview' docs/index.html

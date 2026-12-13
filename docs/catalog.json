@@ -1,0 +1,462 @@
+{
+  "schema_version": 1,
+  "core_revision": "a6ba46728b84e514d7c876830e1ccd6ce4cfcfb9",
+  "mode": "review_preview",
+  "published_count": 0,
+  "entries": [
+    {
+      "source_id": "src-airbyte-1",
+      "provider": "Airbyte",
+      "source_url": "https://airbyte.com/community/write-for-the-community",
+      "kind": "program_page",
+      "review": null,
+      "publication": "candidate"
+    },
+    {
+      "source_id": "src-amezmo-1",
+      "provider": "Amezmo",
+      "source_url": "https://www.amezmo.com/write-for-amemzo",
+      "kind": "program_page",
+      "review": null,
+      "publication": "candidate"
+    },
+    {
+      "source_id": "src-appsignal-1",
+      "provider": "AppSignal",
+      "source_url": "https://blog.appsignal.com/write-for-us",
+      "kind": "program_page",
+      "review": {
+        "source_id": "src-appsignal-1",
+        "observed_on": "2026-12-14",
+        "observation": "redirected",
+        "topic": "Software development",
+        "summary": "The old writing-program URL redirects to the general blog. Current paid writing program status remains unconfirmed.",
+        "locator": "Redirect observed",
+        "resolved_url": "https://blog.appsignal.com/",
+        "review_state": "preliminary",
+        "permission_review": "pending"
+      },
+      "publication": "candidate"
+    },
+    {
+      "source_id": "src-bugfender-1",
+      "provider": "Bugfender",
+      "source_url": "https://bugfender.com/blog/write-for-us/",
+      "kind": "program_page",
+      "review": null,
+      "publication": "candidate"
+    },
+    {
+      "source_id": "src-civo-1",
+      "provider": "Civo",
+      "source_url": "https://www.civo.com/write-for-us",
+      "kind": "program_page",
+      "review": {
+        "source_id": "src-civo-1",
+        "observed_on": "2026-12-14",
+        "observation": "payment_mentioned",
+        "topic": "Cloud & AI",
+        "summary": "The page describes compensation through PayPal or platform credits after acceptance and publication. Original work is required; AI-generated material is excluded.",
+        "locator": "How it works; FAQ",
+        "resolved_url": null,
+        "review_state": "preliminary",
+        "permission_review": "pending"
+      },
+      "publication": "candidate"
+    },
+    {
+      "source_id": "src-code-tuts-1",
+      "provider": "Code Tuts+",
+      "source_url": "https://code.tutsplus.com/call-for-authors-write-for-tuts--cms-22034a",
+      "kind": "program_page",
+      "review": null,
+      "publication": "candidate"
+    },
+    {
+      "source_id": "src-codiga-1",
+      "provider": "Codiga",
+      "source_url": "https://www.codiga.io/write-for-us/",
+      "kind": "program_page",
+      "review": null,
+      "publication": "candidate"
+    },
+    {
+      "source_id": "src-codingsight-1",
+      "provider": "CodingSight",
+      "source_url": "https://codingsight.com",
+      "kind": "program_page",
+      "review": null,
+      "publication": "candidate"
+    },
+    {
+      "source_id": "src-corellium-1",
+      "provider": "Corellium",
+      "source_url": "https://www.corellium.com/contributor-program",
+      "kind": "program_page",
+      "review": null,
+      "publication": "candidate"
+    },
+    {
+      "source_id": "src-draft-dev-1",
+      "provider": "Draft.dev",
+      "source_url": "https://draft.dev/write",
+      "kind": "program_page",
+      "review": {
+        "source_id": "src-draft-dev-1",
+        "observed_on": "2026-12-14",
+        "observation": "payment_mentioned",
+        "topic": "Software development",
+        "summary": "The provider invites developers to apply to its technical writing network and mentions payment. Current assignment rates and eligibility are not established.",
+        "locator": "Write for Draft.dev",
+        "resolved_url": null,
+        "review_state": "preliminary",
+        "permission_review": "pending"
+      },
+      "publication": "candidate"
+    },
+    {
+      "source_id": "src-egghead-1",
+      "provider": "Egghead",
+      "source_url": "https://egghead.io/write-for-egghead",
+      "kind": "program_page",
+      "review": null,
+      "publication": "candidate"
+    },
+    {
+      "source_id": "src-every-developer-content-agency-1",
+      "provider": "Every Developer Content Agency",
+      "source_url": "https://everydeveloper.com/join/",
+      "kind": "program_page",
+      "review": null,
+      "publication": "candidate"
+    },
+    {
+      "source_id": "src-hygraph-1",
+      "provider": "Hygraph",
+      "source_url": "https://hygraph.com/write-for-hygraph",
+      "kind": "program_page",
+      "review": null,
+      "publication": "candidate"
+    },
+    {
+      "source_id": "src-in-plain-english-1",
+      "provider": "In Plain English",
+      "source_url": "https://plainenglish.io/writing/how-to-write-for-in-plain-english",
+      "kind": "program_page",
+      "review": null,
+      "publication": "candidate"
+    },
+    {
+      "source_id": "src-iod-content-agency-1",
+      "provider": "IOD Content Agency",
+      "source_url": "https://iamondemand.com/iod-talent-network/",
+      "kind": "program_page",
+      "review": null,
+      "publication": "candidate"
+    },
+    {
+      "source_id": "src-kestra-1",
+      "provider": "Kestra",
+      "source_url": "https://kestra.io/write-for-us",
+      "kind": "program_page",
+      "review": {
+        "source_id": "src-kestra-1",
+        "observed_on": "2026-12-14",
+        "observation": "redirected",
+        "topic": "Data engineering",
+        "summary": "The old writing-program URL redirects to a general community page. Current paid writing program status remains unconfirmed.",
+        "locator": "Redirect observed",
+        "resolved_url": "https://kestra.io/community",
+        "review_state": "preliminary",
+        "permission_review": "pending"
+      },
+      "publication": "candidate"
+    },
+    {
+      "source_id": "src-loginradius-1",
+      "provider": "LoginRadius",
+      "source_url": "https://www.loginradius.com/blog/guest-blog",
+      "kind": "program_page",
+      "review": null,
+      "publication": "candidate"
+    },
+    {
+      "source_id": "src-magic-1",
+      "provider": "Magic",
+      "source_url": "https://form.typeform.com/to/Wgzsocor",
+      "kind": "application_form",
+      "review": null,
+      "publication": "candidate"
+    },
+    {
+      "source_id": "src-magicpod-1",
+      "provider": "MagicPod",
+      "source_url": "https://frost-act-be2.notion.site/MagicPod-Writers-Program-ea85c41d617943559a351f85c3add632",
+      "kind": "application_form",
+      "review": null,
+      "publication": "candidate"
+    },
+    {
+      "source_id": "src-make-use-of-1",
+      "provider": "Make Use Of",
+      "source_url": "https://www.makeuseof.com/contributor/",
+      "kind": "program_page",
+      "review": null,
+      "publication": "candidate"
+    },
+    {
+      "source_id": "src-mcp-agent-1",
+      "provider": "mcp-agent",
+      "source_url": "https://forms.gle/MALE8ju94QWmYWVdA",
+      "kind": "application_form",
+      "review": null,
+      "publication": "candidate"
+    },
+    {
+      "source_id": "src-mem0-1",
+      "provider": "Mem0",
+      "source_url": "https://mem0ai.notion.site/2edf22c70c9080f7b366d6481e2a8869?pvs=105",
+      "kind": "application_form",
+      "review": null,
+      "publication": "candidate"
+    },
+    {
+      "source_id": "src-mssqltips-1",
+      "provider": "MSSQLTips",
+      "source_url": "https://www.mssqltips.com/contribute/",
+      "kind": "program_page",
+      "review": {
+        "source_id": "src-mssqltips-1",
+        "observed_on": "2026-12-14",
+        "observation": "payment_mentioned",
+        "topic": "Databases & analytics",
+        "summary": "The contribution page describes paid writing and includes an application form. AI-generated material is prohibited; confirm the rate and eligibility directly.",
+        "locator": "Make Money; contributor form",
+        "resolved_url": null,
+        "review_state": "preliminary",
+        "permission_review": "pending"
+      },
+      "publication": "candidate"
+    },
+    {
+      "source_id": "src-nanonet-1",
+      "provider": "Nanonet",
+      "source_url": "https://nanonets.com/blog/write-for-us/",
+      "kind": "program_page",
+      "review": null,
+      "publication": "candidate"
+    },
+    {
+      "source_id": "src-neverinstall-1",
+      "provider": "Neverinstall",
+      "source_url": "https://blog.neverinstall.com/neverinstall-technical-writer-program/",
+      "kind": "program_page",
+      "review": null,
+      "publication": "candidate"
+    },
+    {
+      "source_id": "src-php-architect-1",
+      "provider": "PHP Architect",
+      "source_url": "https://www.phparch.com/editorial/write-for-us/",
+      "kind": "program_page",
+      "review": null,
+      "publication": "candidate"
+    },
+    {
+      "source_id": "src-quicknode-1",
+      "provider": "QuickNode",
+      "source_url": "https://quicknode.notion.site/quicknode/QuickNode-Authorship-Program-d808a87ee50b48c9a16ed19b13e09115",
+      "kind": "application_form",
+      "review": null,
+      "publication": "candidate"
+    },
+    {
+      "source_id": "src-saturncloud-1",
+      "provider": "SaturnCloud",
+      "source_url": "https://saturncloud.io/write-for-us/",
+      "kind": "program_page",
+      "review": null,
+      "publication": "candidate"
+    },
+    {
+      "source_id": "src-signoz-1",
+      "provider": "SigNoz",
+      "source_url": "https://signoz.io/technical-writer-program/",
+      "kind": "program_page",
+      "review": {
+        "source_id": "src-signoz-1",
+        "observed_on": "2026-12-14",
+        "observation": "payment_mentioned",
+        "topic": "Observability & DevOps",
+        "summary": "The provider describes an application process and payment after publication; rates depend on the assignment. Confirm payment methods and eligibility directly.",
+        "locator": "How to apply; General FAQs",
+        "resolved_url": null,
+        "review_state": "preliminary",
+        "permission_review": "pending"
+      },
+      "publication": "candidate"
+    },
+    {
+      "source_id": "src-simple-talk-1",
+      "provider": "Simple Talk",
+      "source_url": "https://www.red-gate.com/simple-talk/write-for-us/",
+      "kind": "program_page",
+      "review": {
+        "source_id": "src-simple-talk-1",
+        "observed_on": "2026-12-14",
+        "observation": "payment_mentioned",
+        "topic": "Databases & analytics",
+        "summary": "The editorial guidelines describe agreed payment for preapproved pitches. AI-generated work is not accepted. Confirm the rate and eligibility directly.",
+        "locator": "Express your interest; Once you're a contributor",
+        "resolved_url": null,
+        "review_state": "preliminary",
+        "permission_review": "pending"
+      },
+      "publication": "candidate"
+    },
+    {
+      "source_id": "src-sitepoint-1",
+      "provider": "SitePoint",
+      "source_url": "https://form.typeform.com/to/DMmYfn",
+      "kind": "application_form",
+      "review": null,
+      "publication": "candidate"
+    },
+    {
+      "source_id": "src-smashing-magazine-1",
+      "provider": "Smashing Magazine",
+      "source_url": "https://www.smashingmagazine.com/write-for-us/",
+      "kind": "program_page",
+      "review": {
+        "source_id": "src-smashing-magazine-1",
+        "observed_on": "2026-12-14",
+        "observation": "payment_mentioned",
+        "topic": "Web & design",
+        "summary": "The author guidelines mention an honorarium and welcome pitches from first-time and experienced writers. Confirm the amount and eligibility.",
+        "locator": "Writing a Smashing Article; Who can submit",
+        "resolved_url": null,
+        "review_state": "preliminary",
+        "permission_review": "pending"
+      },
+      "publication": "candidate"
+    },
+    {
+      "source_id": "src-software-engineering-daily-1",
+      "provider": "Software Engineering Daily",
+      "source_url": "https://softwareengineeringdaily.com/write/",
+      "kind": "program_page",
+      "review": null,
+      "publication": "candidate"
+    },
+    {
+      "source_id": "src-software-testing-help-1",
+      "provider": "Software Testing Help",
+      "source_url": "https://www.softwaretestinghelp.com/become-an-author/",
+      "kind": "program_page",
+      "review": null,
+      "publication": "candidate"
+    },
+    {
+      "source_id": "src-solace-1",
+      "provider": "Solace",
+      "source_url": "https://solace.com/scholars/",
+      "kind": "program_page",
+      "review": {
+        "source_id": "src-solace-1",
+        "observed_on": "2026-12-14",
+        "observation": "paused",
+        "topic": "Data streaming",
+        "summary": "The official program page states that submissions are paused while the program is being reworked.",
+        "locator": "Solace Scholars Program",
+        "resolved_url": null,
+        "review_state": "preliminary",
+        "permission_review": "pending"
+      },
+      "publication": "candidate"
+    },
+    {
+      "source_id": "src-sqlshack-1",
+      "provider": "SQLShack",
+      "source_url": "https://www.sqlshack.com/about-us/",
+      "kind": "program_page",
+      "review": null,
+      "publication": "candidate"
+    },
+    {
+      "source_id": "src-stack-overflow-1",
+      "provider": "Stack Overflow",
+      "source_url": "https://stackoverflow.blog/2020/01/27/blog-contributor-guidelines/?cb=1",
+      "kind": "program_page",
+      "review": null,
+      "publication": "candidate"
+    },
+    {
+      "source_id": "src-testmu-ai-1",
+      "provider": "TestMu AI",
+      "source_url": "https://www.testmuai.com/lambdatest-write-for-us/",
+      "kind": "program_page",
+      "review": null,
+      "publication": "candidate"
+    },
+    {
+      "source_id": "src-testsigma-1",
+      "provider": "TestSigma",
+      "source_url": "https://testsigma.com/testsigma-writers-program",
+      "kind": "program_page",
+      "review": null,
+      "publication": "candidate"
+    },
+    {
+      "source_id": "src-tutorialspoint-1",
+      "provider": "Tutorialspoint",
+      "source_url": "https://www.tutorialspoint.com/about/tutorials_writing.htm",
+      "kind": "program_page",
+      "review": null,
+      "publication": "candidate"
+    },
+    {
+      "source_id": "src-twilio-1",
+      "provider": "Twilio",
+      "source_url": "https://www.twilio.com/en-us/voices",
+      "kind": "program_page",
+      "review": {
+        "source_id": "src-twilio-1",
+        "observed_on": "2026-12-14",
+        "observation": "paused",
+        "topic": "Software development",
+        "summary": "The official page states that new applications are not currently accepted; the published historical rate is not treated as an open offer.",
+        "locator": "Join the Developer Voices Program; Apply Now",
+        "resolved_url": null,
+        "review_state": "preliminary",
+        "permission_review": "pending"
+      },
+      "publication": "candidate"
+    },
+    {
+      "source_id": "src-vultr-1",
+      "provider": "Vultr",
+      "source_url": "https://docs.vultr.com/platform/vultr-creator-program",
+      "kind": "program_page",
+      "review": {
+        "source_id": "src-vultr-1",
+        "observed_on": "2026-12-14",
+        "observation": "program_page",
+        "topic": "Cloud & infrastructure",
+        "summary": "The documentation describes a creator program and links to registration. The reviewed overview does not establish current cash compensation.",
+        "locator": "Introduction; Important Resources",
+        "resolved_url": null,
+        "review_state": "preliminary",
+        "permission_review": "pending"
+      },
+      "publication": "candidate"
+    },
+    {
+      "source_id": "src-webwash-1",
+      "provider": "WebWash",
+      "source_url": "https://www.webwash.net/write-for-us/",
+      "kind": "program_page",
+      "review": null,
+      "publication": "candidate"
+    }
+  ]
+}
