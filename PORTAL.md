@@ -8,7 +8,7 @@ The static site is in `docs/`. For local testing from the repository root:
 
     python -m http.server 8000 --directory docs
 
-Open http://localhost:8000. No paid API, login, tracking or external JavaScript is required. The initial catalog contains 43 discovery leads, 11 preliminary page observations and zero approved active opportunities. A default filter shows checked pages; unreviewed leads are explicitly separate. Payment mentions do not imply an approved offer, published amount or eligibility. Paused and redirected entries are not active opportunities. AI-assisted notes must undergo independent review.
+Open http://localhost:8000. No paid API, login, tracking or external JavaScript is required. The initial catalog contains 43 discovery leads, 24 preliminary page observations and zero approved active opportunities. A default filter shows checked pages; unreviewed leads are explicitly separate. Payment mentions do not imply an approved offer, published amount or eligibility. Paused and redirected entries are not active opportunities. AI-assisted notes must undergo independent review.
 
 ## Rebuild
 

@@ -119,5 +119,148 @@
     "resolved_url": null,
     "review_state": "preliminary",
     "permission_review": "pending"
+  },
+  {
+    "source_id": "src-airbyte-1",
+    "observed_on": "2026-12-14",
+    "observation": "redirected",
+    "topic": "Data integration",
+    "summary": "The former writer-program URL leads to the tutorials library; current contributor recruitment and payment are not established.",
+    "locator": "Redirect observed",
+    "resolved_url": "https://airbyte.com/tutorials",
+    "review_state": "preliminary",
+    "permission_review": "pending"
+  },
+  {
+    "source_id": "src-bugfender-1",
+    "observed_on": "2026-12-14",
+    "observation": "payment_mentioned",
+    "topic": "Mobile & frontend development",
+    "summary": "The developer writer call mentions payment, original technical articles and a registration form. Confirm terms and eligibility before applying.",
+    "locator": "Why write for us?; Getting started",
+    "resolved_url": null,
+    "review_state": "preliminary",
+    "permission_review": "pending"
+  },
+  {
+    "source_id": "src-corellium-1",
+    "observed_on": "2026-12-14",
+    "observation": "payment_mentioned",
+    "topic": "Cybersecurity",
+    "summary": "The contributor guidelines describe paid original mobile-security content and an editorial approval process. AI-generated submissions are excluded.",
+    "locator": "How it works; Exclusive content",
+    "resolved_url": null,
+    "review_state": "preliminary",
+    "permission_review": "pending"
+  },
+  {
+    "source_id": "src-hygraph-1",
+    "observed_on": "2026-12-14",
+    "observation": "payment_mentioned",
+    "topic": "GraphQL & content management",
+    "summary": "The contributor FAQ describes monetary or noncash rewards depending on the assignment. Cash compensation is not guaranteed.",
+    "locator": "Write for Hygraph Program FAQ",
+    "resolved_url": null,
+    "review_state": "preliminary",
+    "permission_review": "pending"
+  },
+  {
+    "source_id": "src-webwash-1",
+    "observed_on": "2026-12-14",
+    "observation": "paused",
+    "topic": "Drupal & web development",
+    "summary": "The provider states that it is no longer taking writer applications. The historical rates are not current offers.",
+    "locator": "Write for Us",
+    "resolved_url": null,
+    "review_state": "preliminary",
+    "permission_review": "pending"
+  },
+  {
+    "source_id": "src-saturncloud-1",
+    "observed_on": "2026-12-14",
+    "observation": "redirected",
+    "topic": "AI infrastructure",
+    "summary": "The old contributor URL redirects to the company homepage; current writing program availability is unknown.",
+    "locator": "Redirect observed",
+    "resolved_url": "https://saturncloud.io/",
+    "review_state": "preliminary",
+    "permission_review": "pending"
+  },
+  {
+    "source_id": "src-loginradius-1",
+    "observed_on": "2026-12-14",
+    "observation": "redirected",
+    "topic": "Identity & security",
+    "summary": "The former guest-blog URL redirects to the company homepage. Current paid contributor status is unconfirmed.",
+    "locator": "Redirect observed",
+    "resolved_url": "https://www.loginradius.com/",
+    "review_state": "preliminary",
+    "permission_review": "pending"
+  },
+  {
+    "source_id": "src-amezmo-1",
+    "observed_on": "2026-12-14",
+    "observation": "payment_mentioned",
+    "topic": "PHP & web development",
+    "summary": "The contributor page advertises paid PHP deployment and web tutorials and requests original work. Confirm the rate and eligibility directly.",
+    "locator": "Write for Amezmo",
+    "resolved_url": null,
+    "review_state": "preliminary",
+    "permission_review": "pending"
+  },
+  {
+    "source_id": "src-every-developer-content-agency-1",
+    "observed_on": "2026-12-14",
+    "observation": "redirected",
+    "topic": "Developer marketing",
+    "summary": "The former network sign-up URL redirects to the agency's about page; current paid writing recruitment is unconfirmed.",
+    "locator": "Redirect observed",
+    "resolved_url": "https://everydeveloper.com/about/",
+    "review_state": "preliminary",
+    "permission_review": "pending"
+  },
+  {
+    "source_id": "src-in-plain-english-1",
+    "observed_on": "2026-12-14",
+    "observation": "payment_mentioned",
+    "topic": "Programming & AI",
+    "summary": "Ordinary publication submissions are unpaid; separate paid assignments are described for selected community members. Current availability and rates require confirmation.",
+    "locator": "Will I get paid for my article?",
+    "resolved_url": null,
+    "review_state": "preliminary",
+    "permission_review": "pending"
+  },
+  {
+    "source_id": "src-iod-content-agency-1",
+    "observed_on": "2026-12-14",
+    "observation": "payment_mentioned",
+    "topic": "Cloud, data & security",
+    "summary": "The talent network advertises paid remote technical content projects and provides an application form. Assignment rates and country-specific eligibility need confirmation.",
+    "locator": "Join IOD’s Network; FAQs",
+    "resolved_url": null,
+    "review_state": "preliminary",
+    "permission_review": "pending"
+  },
+  {
+    "source_id": "src-software-engineering-daily-1",
+    "observed_on": "2026-12-14",
+    "observation": "program_page",
+    "topic": "Software engineering & journalism",
+    "summary": "The page requests writing samples and an application by email, but does not state compensation.",
+    "locator": "How to Apply",
+    "resolved_url": null,
+    "review_state": "preliminary",
+    "permission_review": "pending"
+  },
+  {
+    "source_id": "src-software-testing-help-1",
+    "observed_on": "2026-12-14",
+    "observation": "payment_mentioned",
+    "topic": "Software testing & education",
+    "summary": "The author page describes paid freelance tutorials with bank transfer or PayPal and a submission form. Current assignment availability and compensation require confirmation.",
+    "locator": "Work Opportunity; FAQs",
+    "resolved_url": null,
+    "review_state": "preliminary",
+    "permission_review": "pending"
   }
 ]
