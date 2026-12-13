@@ -1,0 +1,123 @@
+[
+  {
+    "source_id": "src-signoz-1",
+    "observed_on": "2026-12-14",
+    "observation": "payment_mentioned",
+    "topic": "Observability & DevOps",
+    "summary": "The provider describes an application process and payment after publication; rates depend on the assignment. Confirm payment methods and eligibility directly.",
+    "locator": "How to apply; General FAQs",
+    "resolved_url": null,
+    "review_state": "preliminary",
+    "permission_review": "pending"
+  },
+  {
+    "source_id": "src-mssqltips-1",
+    "observed_on": "2026-12-14",
+    "observation": "payment_mentioned",
+    "topic": "Databases & analytics",
+    "summary": "The contribution page describes paid writing and includes an application form. AI-generated material is prohibited; confirm the rate and eligibility directly.",
+    "locator": "Make Money; contributor form",
+    "resolved_url": null,
+    "review_state": "preliminary",
+    "permission_review": "pending"
+  },
+  {
+    "source_id": "src-draft-dev-1",
+    "observed_on": "2026-12-14",
+    "observation": "payment_mentioned",
+    "topic": "Software development",
+    "summary": "The provider invites developers to apply to its technical writing network and mentions payment. Current assignment rates and eligibility are not established.",
+    "locator": "Write for Draft.dev",
+    "resolved_url": null,
+    "review_state": "preliminary",
+    "permission_review": "pending"
+  },
+  {
+    "source_id": "src-civo-1",
+    "observed_on": "2026-12-14",
+    "observation": "payment_mentioned",
+    "topic": "Cloud & AI",
+    "summary": "The page describes compensation through PayPal or platform credits after acceptance and publication. Original work is required; AI-generated material is excluded.",
+    "locator": "How it works; FAQ",
+    "resolved_url": null,
+    "review_state": "preliminary",
+    "permission_review": "pending"
+  },
+  {
+    "source_id": "src-simple-talk-1",
+    "observed_on": "2026-12-14",
+    "observation": "payment_mentioned",
+    "topic": "Databases & analytics",
+    "summary": "The editorial guidelines describe agreed payment for preapproved pitches. AI-generated work is not accepted. Confirm the rate and eligibility directly.",
+    "locator": "Express your interest; Once you're a contributor",
+    "resolved_url": null,
+    "review_state": "preliminary",
+    "permission_review": "pending"
+  },
+  {
+    "source_id": "src-smashing-magazine-1",
+    "observed_on": "2026-12-14",
+    "observation": "payment_mentioned",
+    "topic": "Web & design",
+    "summary": "The author guidelines mention an honorarium and welcome pitches from first-time and experienced writers. Confirm the amount and eligibility.",
+    "locator": "Writing a Smashing Article; Who can submit",
+    "resolved_url": null,
+    "review_state": "preliminary",
+    "permission_review": "pending"
+  },
+  {
+    "source_id": "src-vultr-1",
+    "observed_on": "2026-12-14",
+    "observation": "program_page",
+    "topic": "Cloud & infrastructure",
+    "summary": "The documentation describes a creator program and links to registration. The reviewed overview does not establish current cash compensation.",
+    "locator": "Introduction; Important Resources",
+    "resolved_url": null,
+    "review_state": "preliminary",
+    "permission_review": "pending"
+  },
+  {
+    "source_id": "src-kestra-1",
+    "observed_on": "2026-12-14",
+    "observation": "redirected",
+    "topic": "Data engineering",
+    "summary": "The old writing-program URL redirects to a general community page. Current paid writing program status remains unconfirmed.",
+    "locator": "Redirect observed",
+    "resolved_url": "https://kestra.io/community",
+    "review_state": "preliminary",
+    "permission_review": "pending"
+  },
+  {
+    "source_id": "src-appsignal-1",
+    "observed_on": "2026-12-14",
+    "observation": "redirected",
+    "topic": "Software development",
+    "summary": "The old writing-program URL redirects to the general blog. Current paid writing program status remains unconfirmed.",
+    "locator": "Redirect observed",
+    "resolved_url": "https://blog.appsignal.com/",
+    "review_state": "preliminary",
+    "permission_review": "pending"
+  },
+  {
+    "source_id": "src-solace-1",
+    "observed_on": "2026-12-14",
+    "observation": "paused",
+    "topic": "Data streaming",
+    "summary": "The official program page states that submissions are paused while the program is being reworked.",
+    "locator": "Solace Scholars Program",
+    "resolved_url": null,
+    "review_state": "preliminary",
+    "permission_review": "pending"
+  },
+  {
+    "source_id": "src-twilio-1",
+    "observed_on": "2026-12-14",
+    "observation": "paused",
+    "topic": "Software development",
+    "summary": "The official page states that new applications are not currently accepted; the published historical rate is not treated as an open offer.",
+    "locator": "Join the Developer Voices Program; Apply Now",
+    "resolved_url": null,
+    "review_state": "preliminary",
+    "permission_review": "pending"
+  }
+]

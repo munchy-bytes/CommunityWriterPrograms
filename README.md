@@ -1,5 +1,7 @@
 # Paid Community Writer Programs
 
+> **Munchy Bytes fork:** the original list below is preserved as upstream material and may contain historical rates or statuses. See the [review-preview portal documentation](PORTAL.md) for our independent extension and verification process. Original project by [Daniel Madalitso Phiri and contributors](https://github.com/malgamves/CommunityWriterPrograms); original MIT license retained.
+
 Paid writer programs usually have just enough of an incentive for people to get started creating developer content, besides the extra income it is an amazing opportunity for people to build a career out of it. For non-technical sites, have a look at [http://whopayswriters.com](http://whopayswriters.com).
 
 A list of companies that have paid Developer Community Writer Programs.
