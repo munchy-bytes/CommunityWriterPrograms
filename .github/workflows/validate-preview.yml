@@ -23,6 +23,8 @@ jobs:
       - name: Check preview files and references
         run: |
           test -f docs/index.html
+          test -f docs/ai-detectors.html
+          test -f docs/detectors.css
           test -f docs/style.css
           test -f docs/favicon.svg
           test -f docs/robots.txt
