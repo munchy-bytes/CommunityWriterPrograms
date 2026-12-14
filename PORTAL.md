@@ -1,6 +1,6 @@
 # Community Writer Programs — review preview
 
-Munchy Bytes is extending the original [CommunityWriterPrograms](https://github.com/malgamves/CommunityWriterPrograms) project by Daniel Madalitso Phiri and contributors. The upstream list in README, CONTRIBUTING.md and MIT license are preserved; a fork attribution note has been added. The existing README contains historical upstream data; this preview does not endorse its active status or rates.
+[Munchy Bytes](https://munchy-bytes.github.io/), an independent community initiative for open knowledge, accessible learning and professional growth, is extending the original [CommunityWriterPrograms](https://github.com/malgamves/CommunityWriterPrograms) project by Daniel Madalitso Phiri and contributors. The upstream list in README, CONTRIBUTING.md and MIT license are preserved; a fork attribution note has been added. The existing README contains historical upstream data; this preview does not endorse its active status or rates.
 
 ## Preview
 
