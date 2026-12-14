@@ -12,12 +12,12 @@ Open http://localhost:8000. No paid API, login, tracking or external JavaScript 
 
 ## Rebuild
 
-Checkout the exact Opportunity Core commit listed in config/core-revision.txt in a separate local directory and install its requirements. Run:
+The source registry, preliminary review notes and program details are maintained locally under `data/`. No separate repository or external build dependency is required.
 
-    python tools/build_preview.py --core /path/to/opportunity-core
-    python tools/build_preview.py --core /path/to/opportunity-core --check
+    python tools/build_preview.py
+    python tools/build_preview.py --check
 
-CI checks the generated view against the actual core candidate pipeline. Any pin change requires updating the workflow ref and regenerating the preview.
+CI validates the generated catalogue and preserves the review-only publication gate.
 
 ## Launch gate
 

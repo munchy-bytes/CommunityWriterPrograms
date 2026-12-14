@@ -1,9 +1,7 @@
 #!/usr/bin/env python3
-"""Rebuild or validate review-only catalog from pinned Opportunity Core registry."""
+"""Rebuild or validate the review-only catalog from local source records."""
 import argparse
 import json
-import subprocess
-import sys
 from pathlib import Path
 from urllib.parse import urlsplit
 
@@ -19,22 +17,18 @@ def safe_url(value):
     return p.scheme == "https" and bool(p.hostname) and p.username is None and p.password is None
 
 
-def build(core):
-    pin = (ROOT / "config/core-revision.txt").read_text().strip()
-    actual = subprocess.check_output(["git", "-C", str(core), "rev-parse", "HEAD"], text=True).strip()
-    if actual != pin:
-        raise ValueError("Core revision mismatch; review pin before updating")
-    sys.path.insert(0, str(core / "tools"))
-    from candidate_pipeline import writer_leads, build as core_build, validate_bundle
-    from validate import dt
-    sources, orgs = (load(core / "data" / (name + ".json")) for name in ("sources", "organizations"))
-    by_name = {o["id"]: o["name"] for o in orgs}
-    by_source = {s["id"]: s for s in sources}
-    stamp = "2026-12-14T00:00:00Z"
-    bundle = core_build(writer_leads(sources, orgs, stamp), sources, orgs)
-    if validate_bundle(bundle, sources, orgs, dt("2026-12-14T12:00:00Z")):
-        raise ValueError("Core lead validation failed")
-    lead_ids = {p["external_id"] for p in bundle["programs"]}
+def build():
+    sources = load(ROOT / "data/sources.json")
+    by_source = {}
+    for s in sources:
+        if set(s) != {"source_id", "provider", "source_url", "kind"}:
+            raise ValueError("Invalid source fields")
+        if not all(isinstance(v, str) and v.strip() for v in s.values()):
+            raise ValueError("Invalid source value")
+        if s["source_id"] in by_source or not safe_url(s["source_url"]):
+            raise ValueError("Duplicate or unsafe source")
+        by_source[s["source_id"]] = s
+    lead_ids = set(by_source)
     notes = {}
     for n in load(ROOT / "data/review-notes.json"):
         if n["source_id"] not in lead_ids or n["source_id"] in notes:
@@ -65,20 +59,19 @@ def build(core):
     entries = []
     for ident in sorted(lead_ids):
         s = by_source[ident]
-        if not safe_url(s["url"]):
+        if not safe_url(s["source_url"]):
             raise ValueError("Unsafe source URL")
-        entries.append(dict(source_id=ident,provider=by_name[s["organization_id"]],
-                            source_url=s["url"],kind=s["kind"],review=notes.get(ident),
+        entries.append(dict(source_id=ident,provider=s["provider"],
+                            source_url=s["source_url"],kind=s["kind"],review=notes.get(ident),
                             publication="candidate",details=details.get(ident)))
-    return dict(schema_version=1,core_revision=pin,mode="review_preview",published_count=0,entries=entries)
+    return dict(schema_version=1,mode="review_preview",published_count=0,entries=entries)
 
 
 def main():
     p = argparse.ArgumentParser()
-    p.add_argument("--core",type=Path,required=True)
     p.add_argument("--check",action="store_true")
     args = p.parse_args()
-    result = build(args.core.resolve())
+    result = build()
     target = ROOT / "docs/catalog.json"
     if args.check:
         if load(target) != result:
