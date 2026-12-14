@@ -118,5 +118,13 @@
     "eligibility": null,
     "instructions": "Follow the page's writing-sample and email application instructions.",
     "ai_policy": null
+  },
+  "src-sqlshack-1": {
+    "payment": "unknown",
+    "amount": null,
+    "application": "paused",
+    "eligibility": null,
+    "instructions": "Do not submit a new application while the program is paused.",
+    "ai_policy": null
   }
 }

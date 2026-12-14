@@ -35,7 +35,7 @@ def build():
             raise ValueError("Unknown or duplicate review")
         if set(n) != {"source_id","observed_on","observation","topic","summary","locator","resolved_url","review_state","permission_review"}:
             raise ValueError("Invalid review fields")
-        if n["observation"] not in {"payment_mentioned","program_page","paused","redirected"} or n["review_state"] != "preliminary" or n["permission_review"] != "pending":
+        if n["observation"] not in {"payment_mentioned","program_page","paused","redirected"} or n["review_state"] not in {"preliminary", "maintainer_verified"} or n["permission_review"] != "pending":
             raise ValueError("Preview cannot claim approval")
         from datetime import date
         date.fromisoformat(n["observed_on"])
@@ -78,7 +78,7 @@ def main():
             raise SystemExit("Preview catalog out of date")
     else:
         target.write_text(json.dumps(result,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
-    print("PASS:",len(result["entries"]),"discovery leads;",sum(e["review"] is not None for e in result["entries"]),"preliminary notes; zero published opportunities")
+    print("PASS:",len(result["entries"]),"discovery leads;",sum(e["review"] is not None for e in result["entries"]),"review notes; zero published opportunities")
 
 
 if __name__ == "__main__":

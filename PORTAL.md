@@ -8,7 +8,7 @@ The static site is in `docs/`. For local testing from the repository root:
 
     python -m http.server 8000 --directory docs
 
-Open http://localhost:8000. No paid API, login, tracking or external JavaScript is required. The initial catalog contains 43 discovery leads, 24 preliminary page observations and zero approved active opportunities. The default section shows preliminary advertised recruitment, with separate review and paused/moved sections. Search, topic, compensation and application filters, local favorites and grid/list switching are supported. Advertised amounts are source observations only; no approved offers or guaranteed rates. See AUDIT_QUEUE.md for the 19 remaining leads. Paused and redirected entries are not active opportunities. AI-assisted notes must undergo independent review.
+Open http://localhost:8000. No paid API, login, tracking or external JavaScript is required. The catalog contains 43 leads, 25 reviewed records and one maintainer-verified recruitment opportunity (MSSQLTips). SQLShack is maintainer-confirmed paused. The production publication gate remains separate. The default section shows preliminary advertised recruitment, with separate review and paused/moved sections. Search, topic, compensation and application filters, local favorites and grid/list switching are supported. Advertised amounts are source observations only; no guaranteed rates. See AUDIT_QUEUE.md for the 18 remaining leads. Paused and redirected entries are not active opportunities. AI-assisted notes must undergo independent review.
 
 ## Rebuild
 

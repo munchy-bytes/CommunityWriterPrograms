@@ -394,13 +394,13 @@
       "kind": "program_page",
       "review": {
         "source_id": "src-mssqltips-1",
-        "observed_on": "2026-12-14",
+        "observed_on": "2026-12-15",
         "observation": "payment_mentioned",
         "topic": "Databases & analytics",
-        "summary": "The contribution page describes paid writing and includes an application form. AI-generated material is prohibited; confirm the rate and eligibility directly.",
-        "locator": "Make Money; contributor form",
+        "summary": "The maintainer confirms this writing opportunity is active. The contribution page describes paid writing and includes an application form. AI-generated material is prohibited; confirm current rates and eligibility directly.",
+        "locator": "Maintainer confirmation, December 15, 2026; previously reviewed contribution page (Make Money; contributor form)",
         "resolved_url": null,
-        "review_state": "preliminary",
+        "review_state": "maintainer_verified",
         "permission_review": "pending"
       },
       "publication": "candidate",
@@ -631,9 +631,26 @@
       "provider": "SQLShack",
       "source_url": "https://www.sqlshack.com/about-us/",
       "kind": "program_page",
-      "review": null,
+      "review": {
+        "source_id": "src-sqlshack-1",
+        "observed_on": "2026-12-15",
+        "observation": "paused",
+        "topic": "Databases & analytics",
+        "summary": "The maintainer confirms that SQLShack is currently paused: it is not accepting new writers or publishing articles.",
+        "locator": "Maintainer confirmation, December 15, 2026",
+        "resolved_url": null,
+        "review_state": "maintainer_verified",
+        "permission_review": "pending"
+      },
       "publication": "candidate",
-      "details": null
+      "details": {
+        "payment": "unknown",
+        "amount": null,
+        "application": "paused",
+        "eligibility": null,
+        "instructions": "Do not submit a new application while the program is paused.",
+        "ai_policy": null
+      }
     },
     {
       "source_id": "src-stack-overflow-1",

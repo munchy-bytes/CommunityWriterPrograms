@@ -1,6 +1,6 @@
 # Maintainer audit queue
 
-19 original discovery leads remain for the maintainer. No new observations were added for these leads in the MVP update. Review the current official publisher page, whether it invites new submissions, cash compensation and units, application method, eligibility, AI policy, rights, source terms and last observation date. Unknown means unknown; do not reuse historic rates without evidence. Hosted forms need an official provider link confirming authorship.
+18 original discovery leads remain for the maintainer. SQLShack was confirmed paused and MSSQLTips recruitment was verified by the maintainer on December 15, 2026. Review the current official publisher page, whether it invites new submissions, cash compensation and units, application method, eligibility, AI policy, rights, source terms and last observation date. Unknown means unknown; do not reuse historic rates without evidence. Hosted forms need an official provider link confirming authorship.
 
 - [ ] [Code Tuts+](https://code.tutsplus.com/call-for-authors-write-for-tuts--cms-22034a) — `src-code-tuts-1`
 - [ ] [Codiga](https://www.codiga.io/write-for-us/) — `src-codiga-1`
@@ -16,7 +16,6 @@
 - [ ] [PHP Architect](https://www.phparch.com/editorial/write-for-us/) — `src-php-architect-1`
 - [ ] [QuickNode](https://quicknode.notion.site/quicknode/QuickNode-Authorship-Program-d808a87ee50b48c9a16ed19b13e09115) — `src-quicknode-1`
 - [ ] [SitePoint](https://form.typeform.com/to/DMmYfn) — `src-sitepoint-1`
-- [ ] [SQLShack](https://www.sqlshack.com/about-us/) — `src-sqlshack-1`
 - [ ] [Stack Overflow](https://stackoverflow.blog/2020/01/27/blog-contributor-guidelines/?cb=1) — `src-stack-overflow-1`
 - [ ] [TestMu AI](https://www.testmuai.com/lambdatest-write-for-us/) — `src-testmu-ai-1`
 - [ ] [TestSigma](https://testsigma.com/testsigma-writers-program) — `src-testsigma-1`
