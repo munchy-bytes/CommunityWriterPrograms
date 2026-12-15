@@ -84,3 +84,19 @@
 @keyframes cwp-scan{0%,100%,70%{top:18%;opacity:0}10%{top:18%;opacity:.6}50%{top:82%;opacity:.6}60%{top:82%;opacity:0}}
 @media(hover:hover) and (pointer:fine){:root[data-motion="on"] .hero-actions .primary,:root[data-motion="on"] .handbook-actions .primary{transition:transform .18s ease,filter .18s ease}:root[data-motion="on"] .hero-actions .primary:hover,:root[data-motion="on"] .handbook-actions .primary:hover{transform:translateY(-2px);filter:brightness(1.05)}}
 @media print{.motion-control{display:none!important}}
+
+/* Visible, writing-themed handbook motion. */
+.cover-writing{gap:13px;min-height:290px;box-shadow:8px 8px 0 #f0bc76}
+.cover-writing::before,.cover-writing::after{display:none}
+.writing-cover-art{display:block;position:relative;width:100%;height:auto;max-height:112px;margin:-2px auto;z-index:1;overflow:visible}
+.writing-page{opacity:0;transform-box:view-box;transform-origin:120px 55px}
+.writing-pencil>g{transform-box:fill-box;transform-origin:center}
+:root[data-motion="on"] .writing-page{animation:writer-page-turn 7s ease-in-out infinite}
+:root[data-motion="on"] .writing-pencil>g{animation:writer-pencil 5s ease-in-out infinite}
+:root[data-motion="on"] .writing-ink path{transform-box:fill-box;transform-origin:left center;animation:writer-ink 5s ease-in-out infinite}
+:root[data-motion="on"] .writing-ink path:nth-child(2){animation-delay:.25s}
+:root[data-motion="on"] .writing-ink path:nth-child(3){animation-delay:.5s}
+@keyframes writer-page-turn{0%,20%,75%,100%{opacity:0;transform:scaleX(1)}25%{opacity:1;transform:scaleX(1)}49%{opacity:1;transform:scaleX(-.85)}62%{opacity:0;transform:scaleX(-1)}}
+@keyframes writer-pencil{0%,100%,80%{transform:translate(0,0) rotate(0)}25%{transform:translate(-28px,-7px) rotate(-6deg)}45%{transform:translate(-9px,2px) rotate(5deg)}65%{transform:translate(-23px,8px) rotate(-3deg)}}
+@keyframes writer-ink{0%,100%,72%{transform:scaleX(1);opacity:1}12%{transform:scaleX(.12);opacity:.65}48%{transform:scaleX(1);opacity:1}}
+@media(max-width:780px){.cover-writing{min-height:0;gap:10px}.writing-cover-art{max-width:235px}}
