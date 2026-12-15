@@ -45,3 +45,42 @@
 .memorial-tribute .memorial-tribute-content{padding-top:4px}
 .memorial-tribute-top-actions .memorial-tribute-dismiss{white-space:nowrap}
 .top .memorial-nav{margin:0;padding:5px 8px;cursor:pointer}.top nav{align-items:center}.memorial-tribute button{cursor:pointer}.memorial-links{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}.memorial-links a{display:inline-flex;align-items:center;gap:5px;font-size:12px}.memorial-cv-link svg{vertical-align:middle}
+/* Shared motion preference, applied across the directory and editorial guides. */
+.nav nav{align-items:center;gap:clamp(8px,1.1vw,16px)}
+.motion-control{display:inline-flex;align-items:center;gap:5px;min-height:34px;padding:0 7px;border:1px solid var(--line);border-radius:8px;background:var(--panel);color:var(--muted);font-size:12px;font-weight:650;white-space:nowrap}
+.motion-control svg{flex:none;color:var(--accent)}
+.motion-control select{font:inherit;color:var(--text);background:var(--panel);border:0;padding:5px 0;max-width:75px;cursor:pointer}
+.motion-control:focus-within{outline:2px solid var(--accent);outline-offset:2px}
+.motion-control select:focus-visible{outline:none}
+.top .nav{flex-wrap:wrap;gap:10px 18px}
+.top .nav nav{min-width:0;flex-wrap:wrap}
+@media(max-width:620px){.top .nav nav{gap:9px 12px}.motion-control{font-size:11px}}
+:root[data-motion="off"]{scroll-behavior:auto}
+:root[data-motion="off"] *,:root[data-motion="off"] *::before,:root[data-motion="off"] *::after{animation:none!important;transition:none!important}
+@media(prefers-reduced-motion:reduce){:root:not([data-motion="on"]){scroll-behavior:auto}:root:not([data-motion="on"]) *,:root:not([data-motion="on"]) *::before,:root:not([data-motion="on"]) *::after{animation:none!important;transition:none!important}}
+/* Directory: the pen travels gently as the existing ink strokes appear. */
+:root[data-motion="on"] .editorial-art b{animation:cwp-pen 8s ease-in-out infinite}
+:root[data-motion="on"] .ink-lines i{transform-origin:left center;animation:cwp-ink 8s ease-in-out infinite}
+:root[data-motion="on"] .ink-lines i:nth-child(2){animation-delay:.35s}
+:root[data-motion="on"] .ink-lines i:nth-child(3){animation-delay:.7s}
+:root[data-motion="on"] .hero-journey li::before{animation:cwp-journey 8s ease-in-out infinite}
+:root[data-motion="on"] .hero-journey li:nth-child(2)::before{animation-delay:1s}
+:root[data-motion="on"] .hero-journey li:nth-child(3)::before{animation-delay:2s}
+:root[data-motion="on"] .hero-journey li:nth-child(4)::before{animation-delay:3s}
+@keyframes cwp-pen{0%,100%,80%{transform:rotate(-15deg) translate(0,0)}25%{transform:rotate(-21deg) translate(-7px,3px)}50%{transform:rotate(-11deg) translate(-2px,-5px)}}
+@keyframes cwp-ink{0%,100%,76%{transform:scaleX(1);opacity:1}10%{transform:scaleX(.25);opacity:.65}38%{transform:scaleX(1);opacity:1}}
+@keyframes cwp-journey{0%,100%,35%{opacity:1;transform:scale(1)}15%{opacity:.65;transform:scale(1.45)}}
+/* Handbook and AI detector covers: subtle page-edge and editorial scan effects. */
+.handbook-cover{position:relative;overflow:hidden;isolation:isolate}
+.handbook-cover>span,.handbook-cover>strong{position:relative;z-index:1}
+.handbook-cover::before,.handbook-cover::after{content:"";position:absolute;pointer-events:none;z-index:0}
+.cover-writing::before{inset:0 0 0 auto;width:22%;background:linear-gradient(90deg,transparent,#ffffff12);transform:skewX(-12deg) translateX(25%)}
+.cover-writing::after{right:10px;top:10px;bottom:10px;width:1px;background:#f0bc7659}
+.cover-review::before{inset:0;background:repeating-linear-gradient(0deg,transparent 0 23px,#a9d7c512 23px 24px);opacity:.75}
+.cover-review::after{left:0;right:0;top:18%;height:2px;background:linear-gradient(90deg,transparent,#f0bc76b0,transparent);box-shadow:0 0 10px #f0bc7666;opacity:0}
+:root[data-motion="on"] .cover-writing::before{animation:cwp-page 9s ease-in-out infinite}
+:root[data-motion="on"] .cover-review::after{animation:cwp-scan 8s ease-in-out infinite}
+@keyframes cwp-page{0%,100%,70%{transform:skewX(-12deg) translateX(25%);opacity:.35}35%{transform:skewX(-12deg) translateX(-115%);opacity:.85}}
+@keyframes cwp-scan{0%,100%,70%{top:18%;opacity:0}10%{top:18%;opacity:.6}50%{top:82%;opacity:.6}60%{top:82%;opacity:0}}
+@media(hover:hover) and (pointer:fine){:root[data-motion="on"] .hero-actions .primary,:root[data-motion="on"] .handbook-actions .primary{transition:transform .18s ease,filter .18s ease}:root[data-motion="on"] .hero-actions .primary:hover,:root[data-motion="on"] .handbook-actions .primary:hover{transform:translateY(-2px);filter:brightness(1.05)}}
+@media print{.motion-control{display:none!important}}
