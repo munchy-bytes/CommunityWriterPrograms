@@ -100,3 +100,7 @@
 @keyframes writer-pencil{0%,100%,80%{transform:translate(0,0) rotate(0)}25%{transform:translate(-28px,-7px) rotate(-6deg)}45%{transform:translate(-9px,2px) rotate(5deg)}65%{transform:translate(-23px,8px) rotate(-3deg)}}
 @keyframes writer-ink{0%,100%,72%{transform:scaleX(1);opacity:1}12%{transform:scaleX(.12);opacity:.65}48%{transform:scaleX(1);opacity:1}}
 @media(max-width:780px){.cover-writing{min-height:0;gap:10px}.writing-cover-art{max-width:235px}}
+
+/* One brief tulip sway on entry; follows the site's effective motion preference. */
+@keyframes mb-memorial-flower-sway{0%,100%{transform:rotate(0)}20%{transform:rotate(-10deg)}40%{transform:rotate(8deg)}60%{transform:rotate(-5deg)}80%{transform:rotate(3deg)}}
+:root[data-motion="on"] .memorial-nav>svg{transform-origin:50% 88%;animation:mb-memorial-flower-sway .85s ease-in-out .45s 1 both}
