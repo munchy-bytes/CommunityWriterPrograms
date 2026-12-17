@@ -3,7 +3,7 @@
 (function(){
   "use strict";
   var control=document.getElementById("motion-setting");if(!control)return;
-  var root=document.documentElement,key="cwp-motion",media=window.matchMedia("(prefers-reduced-motion: reduce)"),choice="system";
+  var root=document.documentElement,key="mb-hub-motion",media=window.matchMedia("(prefers-reduced-motion: reduce)"),choice="system";
   try{var s=localStorage.getItem(key);if(s==="on"||s==="off")choice=s}catch(e){}
   function paint(){root.dataset.motion=choice==="system"?(media.matches?"off":"on"):choice;control.value=choice;control.title="Motion: "+choice}
   control.addEventListener("change",function(){choice=control.value;try{if(choice==="system")localStorage.removeItem(key);else localStorage.setItem(key,choice)}catch(e){}paint()});
