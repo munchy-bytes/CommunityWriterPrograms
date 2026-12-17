@@ -233,11 +233,11 @@
       "kind": "program_page",
       "review": {
         "source_id": "src-hygraph-1",
-        "observed_on": "2026-12-14",
+        "observed_on": "2026-12-17",
         "observation": "payment_mentioned",
         "topic": "GraphQL & content management",
         "summary": "The contributor FAQ describes monetary or noncash rewards depending on the assignment. Cash compensation is not guaranteed.",
-        "locator": "Write for Hygraph Program FAQ",
+        "locator": "Write for Hygraph Program FAQ — submitting a proposal and contributor compensation (https://hygraph.com/write-for-hygraph)",
         "resolved_url": null,
         "review_state": "preliminary",
         "permission_review": "pending"
@@ -248,7 +248,7 @@
         "amount": null,
         "application": "unknown",
         "eligibility": null,
-        "instructions": "Confirm current recruitment and whether cash compensation is available.",
+        "instructions": "Pitch an article, code example or guide before drafting. Hygraph does not accept prewritten posts. Confirm whether the reward is cash, a gift card or merchandise before starting.",
         "ai_policy": null
       }
     },
