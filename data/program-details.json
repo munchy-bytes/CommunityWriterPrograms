@@ -7,6 +7,14 @@
     "instructions": "Do not submit a new writer-program application while Airbyte states that submissions are closed.",
     "ai_policy": "The historical program did not accept AI-generated articles."
   },
+  "src-twilio-1": {
+    "payment": "historical",
+    "amount": "$650 per published tutorial for existing accepted contributors",
+    "application": "paused",
+    "eligibility": "New applicants would need to be external authors new to the Twilio blog and able to receive PayPal; the current application window is closed.",
+    "instructions": "Do not prepare or submit a new application while the page says applications are closed. Existing contributors should contact their previous editor.",
+    "ai_policy": "AI- or ChatGPT-written articles are prohibited."
+  },
   "src-amezmo-1": {
     "payment": "cash_mentioned",
     "amount": "$300 per 2,000-word article",

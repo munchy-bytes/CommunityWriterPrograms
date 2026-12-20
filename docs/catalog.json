@@ -702,17 +702,24 @@
       "kind": "program_page",
       "review": {
         "source_id": "src-twilio-1",
-        "observed_on": "2026-12-14",
+        "observed_on": "2026-12-20",
         "observation": "paused",
         "topic": "Software development",
-        "summary": "The official page states that new applications are not currently accepted; the published historical rate is not treated as an open offer.",
-        "locator": "Join the Developer Voices Program; Apply Now",
+        "summary": "The official page states that new applications are not currently accepted. Its $650-per-tutorial rate and PayPal requirement remain available to existing accepted contributors, but are not an open offer for new writers.",
+        "locator": "Join the Developer Voices Program; Who Can Participate; Apply Now; Frequently Asked Questions",
         "resolved_url": null,
         "review_state": "preliminary",
         "permission_review": "pending"
       },
       "publication": "candidate",
-      "details": null
+      "details": {
+        "payment": "historical",
+        "amount": "$650 per published tutorial for existing accepted contributors",
+        "application": "paused",
+        "eligibility": "New applicants would need to be external authors new to the Twilio blog and able to receive PayPal; the current application window is closed.",
+        "instructions": "Do not prepare or submit a new application while the page says applications are closed. Existing contributors should contact their previous editor.",
+        "ai_policy": "AI- or ChatGPT-written articles are prohibited."
+      }
     },
     {
       "source_id": "src-vultr-1",

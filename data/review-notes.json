@@ -243,11 +243,11 @@
   },
   {
     "source_id": "src-twilio-1",
-    "observed_on": "2026-12-14",
+    "observed_on": "2026-12-20",
     "observation": "paused",
     "topic": "Software development",
-    "summary": "The official page states that new applications are not currently accepted; the published historical rate is not treated as an open offer.",
-    "locator": "Join the Developer Voices Program; Apply Now",
+    "summary": "The official page states that new applications are not currently accepted. Its $650-per-tutorial rate and PayPal requirement remain available to existing accepted contributors, but are not an open offer for new writers.",
+    "locator": "Join the Developer Voices Program; Who Can Participate; Apply Now; Frequently Asked Questions",
     "resolved_url": null,
     "review_state": "preliminary",
     "permission_review": "pending"
