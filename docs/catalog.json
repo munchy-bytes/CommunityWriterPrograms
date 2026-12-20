@@ -10,17 +10,24 @@
       "kind": "program_page",
       "review": {
         "source_id": "src-airbyte-1",
-        "observed_on": "2026-12-14",
-        "observation": "redirected",
+        "observed_on": "2026-12-20",
+        "observation": "paused",
         "topic": "Data integration",
-        "summary": "The former writer-program URL leads to the tutorials library; current contributor recruitment and payment are not established.",
-        "locator": "Redirect observed",
-        "resolved_url": "https://airbyte.com/tutorials",
+        "summary": "Airbyte's writer-program article, updated December 14, 2026, explicitly says the program is no longer accepting submissions. Its reward points and up-to-$500 view-based amount are historical terms, not a current offer.",
+        "locator": "Join the Community Writer Program and Earn Money — program status note (https://airbyte.com/learn/join-the-community-writer-program-and-earn-money)",
+        "resolved_url": "https://airbyte.com/learn/join-the-community-writer-program-and-earn-money",
         "review_state": "preliminary",
         "permission_review": "pending"
       },
       "publication": "candidate",
-      "details": null
+      "details": {
+        "payment": "historical",
+        "amount": "Previously advertised reward points exchangeable for swag and up to $500 based on views",
+        "application": "paused",
+        "eligibility": "Historical program covered data engineering, AI and related technical content.",
+        "instructions": "Do not submit a new writer-program application while Airbyte states that submissions are closed.",
+        "ai_policy": "The historical program did not accept AI-generated articles."
+      }
     },
     {
       "source_id": "src-amezmo-1",
@@ -233,11 +240,11 @@
       "kind": "program_page",
       "review": {
         "source_id": "src-hygraph-1",
-        "observed_on": "2026-12-17",
+        "observed_on": "2026-12-20",
         "observation": "payment_mentioned",
         "topic": "GraphQL & content management",
-        "summary": "The contributor FAQ describes monetary or noncash rewards depending on the assignment. Cash compensation is not guaranteed.",
-        "locator": "Write for Hygraph Program FAQ — submitting a proposal and contributor compensation (https://hygraph.com/write-for-hygraph)",
+        "summary": "The current Creator Program accepts applications from developers and technical writers with hands-on Hygraph-related experience. Participants publish approved content on their own channels and Hygraph follows up on compensation; the page does not publish an amount or guarantee cash rather than another reward.",
+        "locator": "Hygraph Creator Program — What we're looking for; How it works; Publish (https://hygraph.com/write-for-hygraph)",
         "resolved_url": null,
         "review_state": "preliminary",
         "permission_review": "pending"
@@ -246,9 +253,9 @@
       "details": {
         "payment": "mixed",
         "amount": null,
-        "application": "unknown",
-        "eligibility": null,
-        "instructions": "Pitch an article, code example or guide before drafting. Hygraph does not accept prewritten posts. Confirm whether the reward is cash, a gift card or merchandise before starting.",
+        "application": "invited",
+        "eligibility": "Developers and technical writers with hands-on experience in structured content, GraphQL APIs, content modeling, AI-driven content systems or solving a real problem with Hygraph.",
+        "instructions": "Apply with the channel where you are active and what you want to create. If matched, follow the brief and editorial review, publish on the agreed channel, and confirm the compensation type and amount before starting.",
         "ai_policy": null
       }
     },
@@ -695,17 +702,24 @@
       "kind": "program_page",
       "review": {
         "source_id": "src-twilio-1",
-        "observed_on": "2026-12-14",
+        "observed_on": "2026-12-20",
         "observation": "paused",
         "topic": "Software development",
-        "summary": "The official page states that new applications are not currently accepted; the published historical rate is not treated as an open offer.",
-        "locator": "Join the Developer Voices Program; Apply Now",
+        "summary": "The official page states that new applications are not currently accepted. Its $650-per-tutorial rate and PayPal requirement remain available to existing accepted contributors, but are not an open offer for new writers.",
+        "locator": "Join the Developer Voices Program; Who Can Participate; Apply Now; Frequently Asked Questions",
         "resolved_url": null,
         "review_state": "preliminary",
         "permission_review": "pending"
       },
       "publication": "candidate",
-      "details": null
+      "details": {
+        "payment": "historical",
+        "amount": "$650 per published tutorial for existing accepted contributors",
+        "application": "paused",
+        "eligibility": "New applicants would need to be external authors new to the Twilio blog and able to receive PayPal; the current application window is closed.",
+        "instructions": "Do not prepare or submit a new application while the page says applications are closed. Existing contributors should contact their previous editor.",
+        "ai_policy": "AI- or ChatGPT-written articles are prohibited."
+      }
     },
     {
       "source_id": "src-vultr-1",
@@ -714,22 +728,22 @@
       "kind": "program_page",
       "review": {
         "source_id": "src-vultr-1",
-        "observed_on": "2026-12-14",
-        "observation": "program_page",
+        "observed_on": "2026-12-20",
+        "observation": "payment_mentioned",
         "topic": "Cloud & infrastructure",
-        "summary": "The documentation describes a creator program and links to registration. The reviewed overview does not establish current cash compensation.",
-        "locator": "Introduction; Important Resources",
+        "summary": "The current Creator Program accepts new account registrations and assignment requests. Official dashboard documentation confirms that accepted submissions receive a payment proposal paid through PayPal; the amount is not published.",
+        "locator": "Introduction to the Vultr Creator Program — Important Resources; Introduction to Vultr Creator Dashboard — How to Accept a Payment Proposal (https://docs.vultr.com/introduction-to-vultr-creator-dashboard)",
         "resolved_url": null,
         "review_state": "preliminary",
         "permission_review": "pending"
       },
       "publication": "candidate",
       "details": {
-        "payment": "unknown",
+        "payment": "cash_mentioned",
         "amount": null,
         "application": "invited",
-        "eligibility": null,
-        "instructions": "Inspect the creator program registration and confirm payment terms.",
+        "eligibility": "Developer-focused technical documentation authors with expertise in deploying, networking or scaling applications on Vultr.",
+        "instructions": "Create a Vultr Creator account, request an available assignment or propose one, and agree to the payment offer before publication. Payment is processed to the contributor's PayPal account after approval.",
         "ai_policy": null
       }
     },
