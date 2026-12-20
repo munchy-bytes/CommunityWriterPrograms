@@ -104,11 +104,11 @@
     "ai_policy": null
   },
   "src-vultr-1": {
-    "payment": "unknown",
+    "payment": "cash_mentioned",
     "amount": null,
     "application": "invited",
-    "eligibility": null,
-    "instructions": "Inspect the creator program registration and confirm payment terms.",
+    "eligibility": "Developer-focused technical documentation authors with expertise in deploying, networking or scaling applications on Vultr.",
+    "instructions": "Create a Vultr Creator account, request an available assignment or propose one, and agree to the payment offer before publication. Payment is processed to the contributor's PayPal account after approval.",
     "ai_policy": null
   },
   "src-software-engineering-daily-1": {

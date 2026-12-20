@@ -714,22 +714,22 @@
       "kind": "program_page",
       "review": {
         "source_id": "src-vultr-1",
-        "observed_on": "2026-12-14",
-        "observation": "program_page",
+        "observed_on": "2026-12-20",
+        "observation": "payment_mentioned",
         "topic": "Cloud & infrastructure",
-        "summary": "The documentation describes a creator program and links to registration. The reviewed overview does not establish current cash compensation.",
-        "locator": "Introduction; Important Resources",
+        "summary": "The current Creator Program accepts new account registrations and assignment requests. Official dashboard documentation confirms that accepted submissions receive a payment proposal paid through PayPal; the amount is not published.",
+        "locator": "Introduction to the Vultr Creator Program — Important Resources; Introduction to Vultr Creator Dashboard — How to Accept a Payment Proposal (https://docs.vultr.com/introduction-to-vultr-creator-dashboard)",
         "resolved_url": null,
         "review_state": "preliminary",
         "permission_review": "pending"
       },
       "publication": "candidate",
       "details": {
-        "payment": "unknown",
+        "payment": "cash_mentioned",
         "amount": null,
         "application": "invited",
-        "eligibility": null,
-        "instructions": "Inspect the creator program registration and confirm payment terms.",
+        "eligibility": "Developer-focused technical documentation authors with expertise in deploying, networking or scaling applications on Vultr.",
+        "instructions": "Create a Vultr Creator account, request an available assignment or propose one, and agree to the payment offer before publication. Payment is processed to the contributor's PayPal account after approval.",
         "ai_policy": null
       }
     },
