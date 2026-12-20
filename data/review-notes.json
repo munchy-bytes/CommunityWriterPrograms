@@ -89,11 +89,11 @@
   },
   {
     "source_id": "src-hygraph-1",
-    "observed_on": "2026-12-17",
+    "observed_on": "2026-12-20",
     "observation": "payment_mentioned",
     "topic": "GraphQL & content management",
-    "summary": "The contributor FAQ describes monetary or noncash rewards depending on the assignment. Cash compensation is not guaranteed.",
-    "locator": "Write for Hygraph Program FAQ — submitting a proposal and contributor compensation (https://hygraph.com/write-for-hygraph)",
+    "summary": "The current Creator Program accepts applications from developers and technical writers with hands-on Hygraph-related experience. Participants publish approved content on their own channels and Hygraph follows up on compensation; the page does not publish an amount or guarantee cash rather than another reward.",
+    "locator": "Hygraph Creator Program — What we're looking for; How it works; Publish (https://hygraph.com/write-for-hygraph)",
     "resolved_url": null,
     "review_state": "preliminary",
     "permission_review": "pending"

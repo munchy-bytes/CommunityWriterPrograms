@@ -233,11 +233,11 @@
       "kind": "program_page",
       "review": {
         "source_id": "src-hygraph-1",
-        "observed_on": "2026-12-17",
+        "observed_on": "2026-12-20",
         "observation": "payment_mentioned",
         "topic": "GraphQL & content management",
-        "summary": "The contributor FAQ describes monetary or noncash rewards depending on the assignment. Cash compensation is not guaranteed.",
-        "locator": "Write for Hygraph Program FAQ — submitting a proposal and contributor compensation (https://hygraph.com/write-for-hygraph)",
+        "summary": "The current Creator Program accepts applications from developers and technical writers with hands-on Hygraph-related experience. Participants publish approved content on their own channels and Hygraph follows up on compensation; the page does not publish an amount or guarantee cash rather than another reward.",
+        "locator": "Hygraph Creator Program — What we're looking for; How it works; Publish (https://hygraph.com/write-for-hygraph)",
         "resolved_url": null,
         "review_state": "preliminary",
         "permission_review": "pending"
@@ -246,9 +246,9 @@
       "details": {
         "payment": "mixed",
         "amount": null,
-        "application": "unknown",
-        "eligibility": null,
-        "instructions": "Pitch an article, code example or guide before drafting. Hygraph does not accept prewritten posts. Confirm whether the reward is cash, a gift card or merchandise before starting.",
+        "application": "invited",
+        "eligibility": "Developers and technical writers with hands-on experience in structured content, GraphQL APIs, content modeling, AI-driven content systems or solving a real problem with Hygraph.",
+        "instructions": "Apply with the channel where you are active and what you want to create. If matched, follow the brief and editorial review, publish on the agreed channel, and confirm the compensation type and amount before starting.",
         "ai_policy": null
       }
     },
