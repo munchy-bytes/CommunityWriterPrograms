@@ -1,4 +1,12 @@
 {
+  "src-airbyte-1": {
+    "payment": "historical",
+    "amount": "Previously advertised reward points exchangeable for swag and up to $500 based on views",
+    "application": "paused",
+    "eligibility": "Historical program covered data engineering, AI and related technical content.",
+    "instructions": "Do not submit a new writer-program application while Airbyte states that submissions are closed.",
+    "ai_policy": "The historical program did not accept AI-generated articles."
+  },
   "src-amezmo-1": {
     "payment": "cash_mentioned",
     "amount": "$300 per 2,000-word article",

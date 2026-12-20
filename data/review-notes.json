@@ -1,12 +1,12 @@
 [
   {
     "source_id": "src-airbyte-1",
-    "observed_on": "2026-12-14",
-    "observation": "redirected",
+    "observed_on": "2026-12-20",
+    "observation": "paused",
     "topic": "Data integration",
-    "summary": "The former writer-program URL leads to the tutorials library; current contributor recruitment and payment are not established.",
-    "locator": "Redirect observed",
-    "resolved_url": "https://airbyte.com/tutorials",
+    "summary": "Airbyte's writer-program article, updated December 14, 2026, explicitly says the program is no longer accepting submissions. Its reward points and up-to-$500 view-based amount are historical terms, not a current offer.",
+    "locator": "Join the Community Writer Program and Earn Money — program status note (https://airbyte.com/learn/join-the-community-writer-program-and-earn-money)",
+    "resolved_url": "https://airbyte.com/learn/join-the-community-writer-program-and-earn-money",
     "review_state": "preliminary",
     "permission_review": "pending"
   },
