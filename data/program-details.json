@@ -76,7 +76,7 @@
     "amount": null,
     "application": "invited",
     "eligibility": "Technical expertise; prior writing experience preferred but not required.",
-    "instructions": "Contact the editor as directed on the official page with subjects and samples.",
+    "instructions": "Email editor@simple-talk.com your subject areas, links to samples (published or unpublished) and relevant profiles. Once accepted as a contributor, get each pitch approved and agree on payment before writing. Work created beforehand is ineligible for payment.",
     "ai_policy": "Contributor-created content required; AI-generated content not accepted."
   },
   "src-smashing-magazine-1": {
@@ -115,8 +115,8 @@
     "payment": "cash_mentioned",
     "amount": null,
     "application": "invited",
-    "eligibility": "Software testing or technical tutorial expertise.",
-    "instructions": "Review the author page and confirm availability before submitting.",
+    "eligibility": "Hands-on experience in the proposed subject. The page accepts technical and nontechnical topics.",
+    "instructions": "Use the author form to list specific topics, rate your skill in each from 1 to 10 and describe your experience. Include samples or links if available. Agree on the topic and obtain the writing guidelines before drafting.",
     "ai_policy": null
   },
   "src-vultr-1": {

@@ -177,11 +177,11 @@
   },
   {
     "source_id": "src-simple-talk-1",
-    "observed_on": "2026-12-14",
+    "observed_on": "2026-12-26",
     "observation": "payment_mentioned",
     "topic": "Databases & analytics",
     "summary": "The editorial guidelines describe agreed payment for preapproved pitches. AI-generated work is not accepted. Confirm the rate and eligibility directly.",
-    "locator": "Express your interest; Once you're a contributor",
+    "locator": "Contributor guidelines, application and Once you’re a Simple Talk contributor (https://www.red-gate.com/simple-talk/write-for-us/)",
     "resolved_url": null,
     "review_state": "preliminary",
     "permission_review": "pending"
@@ -210,11 +210,11 @@
   },
   {
     "source_id": "src-software-testing-help-1",
-    "observed_on": "2026-12-14",
+    "observed_on": "2026-12-26",
     "observation": "payment_mentioned",
     "topic": "Software testing & education",
-    "summary": "The author page describes paid freelance tutorials with bank transfer or PayPal and a submission form. Current assignment availability and compensation require confirmation.",
-    "locator": "Work Opportunity; FAQs",
+    "summary": "The author page describes biweekly payment for completed work by bank transfer or PayPal. Compensation depends on expertise and writing quality. Confirm the rate and assignment availability directly.",
+    "locator": "Work Opportunity, FAQs and How Do I Apply? (https://www.softwaretestinghelp.com/become-an-author/)",
     "resolved_url": null,
     "review_state": "preliminary",
     "permission_review": "pending"
