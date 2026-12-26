@@ -36,7 +36,7 @@
     "amount": null,
     "application": "invited",
     "eligibility": "Professional backend development or observability experience; technical writing samples.",
-    "instructions": "Choose or propose a topic and submit samples via the official application form.",
+    "instructions": "Choose a wishlist topic or pitch your own. Use the linked form to submit a proposal and samples of your previous technical writing on backend topics.",
     "ai_policy": null
   },
   "src-draft-dev-1": {
@@ -132,7 +132,7 @@
     "amount": null,
     "application": "invited",
     "eligibility": null,
-    "instructions": "Follow the page's writing-sample and email application instructions.",
+    "instructions": "Email editor@softwareengineeringdaily.com two or three samples (published or unpublished), a short note on your background and preferred topics, and a link to your LinkedIn profile or personal website.",
     "ai_policy": null
   },
   "src-sqlshack-1": {

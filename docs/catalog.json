@@ -482,11 +482,11 @@
       "kind": "program_page",
       "review": {
         "source_id": "src-signoz-1",
-        "observed_on": "2026-12-14",
+        "observed_on": "2026-12-26",
         "observation": "payment_mentioned",
         "topic": "Observability & DevOps",
-        "summary": "The provider describes an application process and payment after publication; rates depend on the assignment. Confirm payment methods and eligibility directly.",
-        "locator": "How to apply; General FAQs",
+        "summary": "Agree on the article fee before writing. SigNoz bases it on the expertise required. After publication, submit a receipt. SigNoz estimates 3–7 working days for payment via PayPal internationally or bank transfer in India.",
+        "locator": "How to apply, Our Editorial process and General FAQs (https://signoz.io/technical-writer-program/)",
         "resolved_url": null,
         "review_state": "preliminary",
         "permission_review": "pending"
@@ -497,7 +497,7 @@
         "amount": null,
         "application": "invited",
         "eligibility": "Professional backend development or observability experience; technical writing samples.",
-        "instructions": "Choose or propose a topic and submit samples via the official application form.",
+        "instructions": "Choose a wishlist topic or pitch your own. Use the linked form to submit a proposal and samples of your previous technical writing on backend topics.",
         "ai_policy": null
       }
     },
@@ -569,11 +569,11 @@
       "kind": "program_page",
       "review": {
         "source_id": "src-software-engineering-daily-1",
-        "observed_on": "2026-12-14",
+        "observed_on": "2026-12-26",
         "observation": "program_page",
         "topic": "Software engineering & journalism",
-        "summary": "The page requests writing samples and an application by email, but does not state compensation.",
-        "locator": "How to Apply",
+        "summary": "The editorial team invites applications for software engineering reporting and broader technology journalism. The page does not specify compensation.",
+        "locator": "Write for Software Engineering Daily, How to Apply (https://softwareengineeringdaily.com/write/)",
         "resolved_url": null,
         "review_state": "preliminary",
         "permission_review": "pending"
@@ -584,7 +584,7 @@
         "amount": null,
         "application": "invited",
         "eligibility": null,
-        "instructions": "Follow the page's writing-sample and email application instructions.",
+        "instructions": "Email editor@softwareengineeringdaily.com two or three samples (published or unpublished), a short note on your background and preferred topics, and a link to your LinkedIn profile or personal website.",
         "ai_policy": null
       }
     },
