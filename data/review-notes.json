@@ -100,11 +100,11 @@
   },
   {
     "source_id": "src-in-plain-english-1",
-    "observed_on": "2026-12-14",
+    "observed_on": "2026-12-26",
     "observation": "payment_mentioned",
     "topic": "Programming & AI",
     "summary": "Ordinary publication submissions are unpaid; separate paid assignments are described for selected community members. Current availability and rates require confirmation.",
-    "locator": "Will I get paid for my article?",
+    "locator": "Will I get paid for my article? (https://plainenglish.io/writing/how-to-write-for-in-plain-english)",
     "resolved_url": null,
     "review_state": "preliminary",
     "permission_review": "pending"
@@ -254,11 +254,11 @@
   },
   {
     "source_id": "src-vultr-1",
-    "observed_on": "2026-12-20",
+    "observed_on": "2026-12-26",
     "observation": "payment_mentioned",
     "topic": "Cloud & infrastructure",
-    "summary": "The current Creator Program accepts new account registrations and assignment requests. Official dashboard documentation confirms that accepted submissions receive a payment proposal paid through PayPal; the amount is not published.",
-    "locator": "Introduction to the Vultr Creator Program — Important Resources; Introduction to Vultr Creator Dashboard — How to Accept a Payment Proposal (https://docs.vultr.com/introduction-to-vultr-creator-dashboard)",
+    "summary": "Vultr invites technical authors to request assignments. The handbook lists ceilings by complexity. Shorter articles and work requiring more editing earn less. Updates start at half the base rate. The dashboard shows the proposed fee after editorial approval.",
+    "locator": "Creator Handbook, pp. 3–5, Introduction and Payout Structure (https://del1.vultrobjects.com/documents/vultr-creators-handbook.pdf), linked from Important Resources. Dashboard, How to Accept a Payment Proposal (https://docs.vultr.com/introduction-to-vultr-creator-dashboard)",
     "resolved_url": null,
     "review_state": "preliminary",
     "permission_review": "pending"

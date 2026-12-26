@@ -99,8 +99,8 @@
     "payment": "conditional",
     "amount": null,
     "application": "unknown",
-    "eligibility": "Separate paid assignments may be available to selected community members.",
-    "instructions": "Confirm access to a paid assignment; normal publication submissions are unpaid.",
+    "eligibility": "Paid assignments are limited to writers in the publisher’s Discord community. Selection depends on relevant technical skills, with preference for top blog contributors.",
+    "instructions": "Follow the Discord link in the payment FAQ and confirm assignment terms before writing. Ordinary publication submissions are unpaid.",
     "ai_policy": null
   },
   "src-iod-content-agency-1": {
@@ -121,11 +121,11 @@
   },
   "src-vultr-1": {
     "payment": "cash_mentioned",
-    "amount": null,
+    "amount": "Up to $400 for a basic article, $600 for intermediate or $800 for advanced, before adjustments",
     "application": "invited",
     "eligibility": "Developer-focused technical documentation authors with expertise in deploying, networking or scaling applications on Vultr.",
-    "instructions": "Create a Vultr Creator account, request an available assignment or propose one, and agree to the payment offer before publication. Payment is processed to the contributor's PayPal account after approval.",
-    "ai_policy": null
+    "instructions": "Register as a Vultr Creator, request or propose an assignment and submit it for review. Check your PayPal address and accept the offer on the approved assignment. Allow up to five business days for processing. Vultr publishes after confirming payment. Do not republish elsewhere.",
+    "ai_policy": "Vultr requires original work and rejects AI-generated material."
   },
   "src-software-engineering-daily-1": {
     "payment": "unknown",
